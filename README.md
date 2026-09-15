@@ -418,7 +418,7 @@ credit-card-approval-project/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/credit_card-approval-project.git
+git clone https://github.com/AustinMaithya/credit_card_approval_project.git
 ```
 
 ### Navigate to Project Folder
@@ -483,5 +483,5 @@ Data Analyst | Data Scientist | Machine Learning Enthusiast
 * Model Deployment
 
 ---
-#   c r e d i t _ c a r d _ a p p r o v a l _ p r o j e c t  
- 
+
+
