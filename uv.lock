@@ -178,25 +178,35 @@ name = "credit-card-approval-prediction"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "cross" },
     { name = "kaggle" },
     { name = "matplotlib" },
     { name = "pandas" },
     { name = "scikit-learn" },
     { name = "seaborn" },
+    { name = "validation" },
     { name = "xgboost" },
     { name = "zip-files" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "cross", specifier = ">=1.0.3" },
     { name = "kaggle", specifier = ">=2.2.1" },
     { name = "matplotlib", specifier = ">=3.10.9" },
     { name = "pandas", specifier = ">=3.0.3" },
     { name = "scikit-learn", specifier = ">=1.9.0" },
     { name = "seaborn", specifier = ">=0.13.2" },
+    { name = "validation", specifier = ">=0.8.3" },
     { name = "xgboost", specifier = ">=3.2.0" },
     { name = "zip-files", specifier = ">=0.4.1" },
 ]
+
+[[package]]
+name = "cross"
+version = "1.0.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/4f/8b61cdf8bb9e11a19e60369199e27e4f93de46a12a10767976243edd97ff/cross-1.0.3.tar.gz", hash = "sha256:8f62bb14d3fca10193767cdad1e2d7d1812d2a3db6a26d7a891e55127cfaf441", size = 15739, upload-time = "2017-02-03T22:04:37.331Z" }
 
 [[package]]
 name = "cycler"
@@ -1087,6 +1097,15 @@ sdist = { url = "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e
 wheels = [
     { url = "https://files.pythonhosted.org/packages/7f/3e/5db95bcf282c52709639744ca2a8b149baccf648e39c8cc87553df9eae0c/urllib3-2.7.0-py3-none-any.whl", hash = "sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897", size = 131087, upload-time = "2026-05-07T16:13:17.151Z" },
 ]
+
+[[package]]
+name = "validation"
+version = "0.8.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "six" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ba/f7/0271494d63791033cc993d446f55f86d8c59a45935981b450def3457494e/validation-0.8.3.tar.gz", hash = "sha256:c4aed7dd548b5ad3ba12306cda7322658490e22dedef29295fdb8692b1b4fe3a", size = 28585, upload-time = "2022-08-11T15:09:27.839Z" }
 
 [[package]]
 name = "webencodings"
